@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stepper UI Upgrade</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+  <main class="page">
+    <header class="heading">
+      <h1>UPGRADE YOUR<br>STEPPER UI</h1>
+      <p>HTML | CSS</p>
+    </header>
+
+    <section class="stepper-card basic-card">
+      <h2>Basic Stepper 🥳</h2>
+      <p class="subtitle">Simple • Gray • Traditional</p>
+      <div class="stepper basic" data-stepper="basic">
+        <div class="track"><span class="track-fill"></span></div>
+        <button class="step active" data-index="0" aria-label="Go to Account">
+          <span class="circle">1</span><span class="step-label">Account</span>
+        </button>
+        <button class="step" data-index="1" aria-label="Go to Details">
+          <span class="circle">2</span><span class="step-label">Details</span>
+        </button>
+        <button class="step" data-index="2" aria-label="Go to Complete">
+          <span class="circle">3</span><span class="step-label">Complete</span>
+        </button>
+      </div>
+      <div class="step-content basic-content" aria-live="polite">
+        <strong class="content-title">Account</strong>
+        <span class="content-description">Create your account to get started.</span>
+      </div>
+      <div class="controls">
+        <button class="control secondary" data-action="prev" data-target="basic" disabled>Previous</button>
+        <button class="control" data-action="next" data-target="basic">Next</button>
+      </div>
+    </section>
+
+    <div class="upgrade-label">⬇ UPGRADE TO THIS ⬇</div>
+
+    <section class="stepper-card premium-card">
+      <span class="pill">Modern SaaS Style 🚀</span>
+      <h2>Premium Stepper 🔥</h2>
+      <p class="subtitle">Animated • Interactive • Modern</p>
+      <div class="stepper premium" data-stepper="premium">
+        <div class="track"><span class="track-fill"></span></div>
+        <button class="step active" data-index="0" aria-label="Go to Account">
+          <span class="circle"><i class="fa-solid fa-user"></i></span><span class="step-label">Account</span>
+        </button>
+        <button class="step" data-index="1" aria-label="Go to Details">
+          <span class="circle"><i class="fa-solid fa-file-lines"></i></span><span class="step-label">Details</span>
+        </button>
+        <button class="step" data-index="2" aria-label="Go to Complete">
+          <span class="circle"><i class="fa-regular fa-circle-check"></i></span><span class="step-label">Complete</span>
+        </button>
+      </div>
+      <div class="step-content premium-content" aria-live="polite">
+        <strong class="content-title">Account</strong>
+        <span class="content-description">Create your account to get started.</span>
+      </div>
+      <div class="controls">
+        <button class="control secondary" data-action="prev" data-target="premium" disabled>Previous</button>
+        <button class="control premium-next" data-action="next" data-target="premium">Next step</button>
+      </div>
+    </section>
+    <footer>FOLLOW FOR MORE UI UPGRADES</footer>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
